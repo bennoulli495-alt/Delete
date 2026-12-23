@@ -53,4 +53,13 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended:1.7.8")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
+
+    // Media3 ExoPlayer core & session modules
+implementation("androidx.media3:media3-exoplayer:1.5.0")
+implementation("androidx.media3:media3-ui:1.5.0")
+implementation("androidx.media3:media3-session:1.5.0")
+
+// ViewModel & Lifecycle
+implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
 }
